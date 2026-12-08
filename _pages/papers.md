@@ -79,7 +79,7 @@ Witman, M. D.; <a class="person-link" href="{{ '/people/#sebastian-pujet' | rela
 
 <div class="publication-links">
   <a href="../assets/papers/Witman2026.pdf" aria-label="PDF: Transfer Learning on Universal Interatomic Potential Embeddings Improves Generalization in Structure-Property Defect Models.">PDF</a>
-  <a href="https://doi.org/10.26434/chemrxiv.15003938/v2" aria-label="DOI: Transfer Learning on Universal Interatomic Potential Embeddings Improves Generalization in Structure-Property Defect Models.">DOI</a>
+  <a href="https://doi.org/10.1103/9y8g-pz34" aria-label="DOI: Transfer Learning on Universal Interatomic Potential Embeddings Improves Generalization in Structure-Property Defect Models.">DOI</a>
   <a href="https://github.com/sandialabs/d2gnn" aria-label="Code: Transfer Learning on Universal Interatomic Potential Embeddings Improves Generalization in Structure-Property Defect Models.">Code</a>
   <a href="https://doi.org/10.5281/zenodo.8087871" aria-label="Data: Transfer Learning on Universal Interatomic Potential Embeddings Improves Generalization in Structure-Property Defect Models.">Data</a>
 </div>
