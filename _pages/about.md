@@ -12,7 +12,7 @@ feature_row:
   - image_path: /assets/images/catalyst-surfaces.png
     alt: "Phase diagram of particles on a flat model surface, coverage against temperature, with ordered, disordered, and gas regions"
     title: "Surface Phase Diagrams"
-    excerpt: "First-principles calculations and nested sampling predict catalyst surface structures as functions of temperature and pressure."
+    excerpt: "First-principles calculations and nested sampling predict how catalyst surface structures change with conditions such as temperature, pressure, coverage, and chemical potential."
     url: "/research/#surface-phase-diagrams"
     btn_label: "Explore Surface Research"
     btn_class: "btn--primary"
