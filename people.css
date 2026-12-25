@@ -56,6 +56,11 @@
 .people-directory-row > .people-identity { grid-column: 2 / -1; grid-row: 1; }
 .people-directory-row > .people-background { grid-column: 2; grid-row: 2; }
 .people-directory-row > .people-contact { grid-column: 3; grid-row: 2; }
+/* A row with a research line places it between the name and the education details. */
+.people-directory-row--research > .people-portrait { grid-row: 1 / span 3; }
+.people-directory-row--research > .people-research { grid-column: 2 / -1; grid-row: 2; }
+.people-directory-row--research > .people-background,
+.people-directory-row--research > .people-contact { grid-row: 3; }
 .people-directory-row--featured {
   margin-bottom: 0.5rem;
   padding: 1.5rem;
@@ -106,6 +111,15 @@
   font-size: 0.9rem;
   font-weight: 700;
   line-height: 1.35;
+}
+
+.people-page .people-research {
+  min-width: 0;
+  margin: 0;
+  color: var(--people-ink);
+  font-size: 1rem;
+  line-height: 1.5;
+  overflow-wrap: break-word;
 }
 
 .people-background,
@@ -234,6 +248,10 @@
   .people-directory-row > .people-identity { grid-column: 2; }
   .people-directory-row > .people-background { grid-column: 1 / -1; grid-row: 2; }
   .people-directory-row > .people-contact { grid-column: 1 / -1; grid-row: 3; }
+  .people-directory-row--research > .people-portrait { grid-row: 1; }
+  .people-directory-row--research > .people-research { grid-column: 1 / -1; grid-row: 2; }
+  .people-directory-row--research > .people-background { grid-row: 3; }
+  .people-directory-row--research > .people-contact { grid-row: 4; }
   .people-alumni-header { display: none; }
   .people-alumni-row { grid-template-columns: 1fr; gap: 0.65rem; padding: 1.25rem 0; }
   .people-field-label { display: block; margin-bottom: 0.15rem; color: var(--people-ink); font-weight: 600; font-size: 0.85em; }

@@ -47,7 +47,7 @@ layout: splash
   <h2 id="current-group-members" class="people-section-title">Current Group Members</h2>
   <div class="people-directory">
     {% for person in site.data.people.current_members %}
-      <article id="{{ person.name | slugify }}" class="people-directory-row" aria-labelledby="{{ person.name | slugify }}-name" tabindex="-1">
+      <article id="{{ person.name | slugify }}" class="people-directory-row{% if person.research %} people-directory-row--research{% endif %}" aria-labelledby="{{ person.name | slugify }}-name" tabindex="-1">
         <img
           class="people-portrait"
           src="{{ person.image | relative_url }}"
@@ -60,6 +60,9 @@ layout: splash
           <h3 id="{{ person.name | slugify }}-name" class="people-name">{{ person.name }}</h3>
           <p class="people-role">{{ person.role }}</p>
         </div>
+        {% if person.research %}
+          <p class="people-research">{{ person.research }}</p>
+        {% endif %}
         <div class="people-background">
           {% for item in person.background %}
             <p>{{ item }}</p>
