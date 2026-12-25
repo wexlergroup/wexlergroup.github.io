@@ -3,33 +3,46 @@ layout: none
 ---
 {%- comment -%}
 Overrides the theme's search index, which covers only news posts.
-Adds the About page, every paper, software package, course, research topic, and group member.
-Page sections are found by their headings, so new entries on those pages are indexed automatically.
+Adds every paper, software package, course, research topic, and group member, the About page, and
+the photo descriptions in the gallery. Page sections are found by their headings, so new entries on
+those pages are indexed automatically. The Related Work lists on the Research page are left out,
+because each of those papers has its own entry.
 {%- endcomment -%}
 
 var store = [
   {%- for post in site.posts -%}
   {
     "title": {{ post.title | jsonify }},
-    "excerpt": {{ post.content | strip_html | normalize_whitespace | truncatewords: 80 | jsonify }},
+    "excerpt": {{ post.content | strip_html | normalize_whitespace | jsonify }},
     "url": {{ post.url | relative_url | jsonify }}
   },
   {%- endfor -%}
 
-  {%- assign sources = "/papers/ h3,/software/ h3,/teaching/ h2,/research/ h2" | split: "," -%}
+  {%- assign sources = "/about/ h2,/papers/ h3,/software/ h3,/teaching/ h2,/research/ h2" | split: "," -%}
   {%- for source in sources -%}
     {%- assign source_parts = source | split: " " -%}
     {%- assign open_tag = source_parts[1] | prepend: "<" -%}
     {%- assign close_tag = source_parts[1] | prepend: "</" | append: ">" -%}
     {%- assign source_page = site.pages | where: "url", source_parts[0] | first -%}
     {%- assign sections = source_page.content | markdownify | split: open_tag -%}
+    {%- assign intro = sections | first | split: "</h1>" | last | split: "<nav" | first | split: "<h2" | first -%}
+    {%- assign intro = intro | prepend: " " | prepend: source_page.excerpt | strip_html | normalize_whitespace -%}
+    {%- if intro != "" %}
+  {
+    "title": {{ source_page.title | jsonify }},
+    "excerpt": {{ intro | jsonify }},
+    "url": {{ source_page.url | relative_url | jsonify }}
+  },
+    {%- endif -%}
     {%- for section in sections offset: 1 -%}
       {%- assign section_parts = section | split: close_tag -%}
       {%- assign anchor = section_parts[0] | split: 'id="' | last | split: '"' | first -%}
-      {%- assign text = section_parts[1] | split: '<div class="publication-links"' | first | split: "<h2" | first -%}
+      {%- comment -%} This About section holds only buttons to other pages. {%- endcomment -%}
+      {%- if anchor == "explore-our-work" -%}{%- continue -%}{%- endif -%}
+      {%- assign text = section_parts[1] | split: '<div class="publication-links"' | first | split: '<h3 id="related-work' | first | split: "<h2" | first -%}
   {
     "title": {{ section_parts[0] | prepend: open_tag | strip_html | normalize_whitespace | jsonify }},
-    "excerpt": {{ text | strip_html | normalize_whitespace | truncatewords: 80 | jsonify }},
+    "excerpt": {{ text | strip_html | normalize_whitespace | jsonify }},
     "url": {{ source_parts[0] | append: "#" | append: anchor | relative_url | jsonify }}
   },
     {%- endfor -%}
@@ -48,11 +61,18 @@ var store = [
   },
   {%- endfor -%}
 
-  {%- assign about = site.pages | where: "url", "/about/" | first -%}
+  {%- assign gallery = site.pages | where: "url", "/gallery/" | first -%}
+  {%- capture photos -%}
+    {%- for image in site.static_files -%}
+      {%- if image.path contains "assets/photos" and site.data.photo_alts[image.path] -%}
+        {{ site.data.photo_alts[image.path] }}.{{ " " }}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
   {
-    "title": "About the Wexler Group",
-    "excerpt": {{ about.excerpt | strip_html | normalize_whitespace | jsonify }},
-    "url": {{ "/about/" | relative_url | jsonify }}
+    "title": {{ gallery.title | jsonify }},
+    "excerpt": {{ photos | normalize_whitespace | jsonify }},
+    "url": {{ gallery.url | relative_url | jsonify }}
   }
 ]
 

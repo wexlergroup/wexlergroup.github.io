@@ -1,7 +1,9 @@
 <script src="https://cdn.jsdelivr.net/npm/glider-js@1/glider.min.js"></script>
 <script>
   window.addEventListener('load', function(){
-    new Glider(document.querySelector('.glider'), {
+    var slider = document.querySelector('.glider');
+    if (!slider) return;
+    new Glider(slider, {
       slidesToShow: 3,          // show 3 images at once
       slidesToScroll: 1,
       dots: '.dots',
