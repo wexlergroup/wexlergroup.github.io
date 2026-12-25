@@ -55,30 +55,16 @@ is based in the Department of Chemistry at Washington University in St. Louis.
 ## Selected Papers and Preprints
 
 <div class="about-publications">
+{% for paper in site.data.selected_papers %}
   <div class="about-publication">
-    <h3>Surface Phase Diagrams from Nested Sampling</h3>
-    <p class="card-meta"><em>Phys. Chem. Chem. Phys.</em> · 2024</p>
-    <p>First-principles calculations and nested sampling predict catalyst surface structures as functions of temperature and gas pressure.</p>
+    <h3>{{ paper.title }}</h3>
+    <p class="card-meta"><em>{{ paper.journal }}</em> · {{ paper.year }}{% if paper.status %} · {{ paper.status }}{% endif %}</p>
+    <p>{{ paper.summary }}</p>
     <div class="about-links">
-      <a href="https://doi.org/10.1039/D4CP00050A" aria-label="Read paper: Surface Phase Diagrams from Nested Sampling">Read paper</a>
+      <a href="{{ paper.url }}" aria-label="{{ paper.link_label }}: {{ paper.title | escape }}">{{ paper.link_label }}</a>
     </div>
   </div>
-  <div class="about-publication">
-    <h3>Large-Scale Experimental Validation of Thermochemical Water-Splitting Oxides Discovered by Defect Graph Neural Networks</h3>
-    <p class="card-meta"><em>Mater. Horiz.</em> · 2026</p>
-    <p>Defect graph neural networks identified candidate thermochemical water-splitting oxides for experimental validation.</p>
-    <div class="about-links">
-      <a href="https://doi.org/10.1039/D5MH01566A" aria-label="Read paper: Large-Scale Experimental Validation of Thermochemical Water-Splitting Oxides">Read paper</a>
-    </div>
-  </div>
-  <div class="about-publication">
-    <h3>Equilibrium Thermochemistry and Crystallographic Morphology of Manganese Sulfide Nanocrystals</h3>
-    <p class="card-meta"><em>npj Comput. Mater.</em> · 2026 · In press</p>
-    <p>Equilibrium thermochemistry predicts the crystal phase and morphology of manganese sulfide nanocrystals.</p>
-    <div class="about-links">
-      <a href="https://doi.org/10.48550/arXiv.2603.05420" aria-label="Read preprint: Equilibrium Thermochemistry and Crystallographic Morphology of Manganese Sulfide Nanocrystals">Read preprint</a>
-    </div>
-  </div>
+{% endfor %}
 </div>
 
 ## Principal Investigator
