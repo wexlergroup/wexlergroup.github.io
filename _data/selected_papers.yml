@@ -4,7 +4,7 @@
 - title: "Surface Phase Diagrams from Nested Sampling"
   journal: "Phys. Chem. Chem. Phys."
   year: 2024
-  summary: "First-principles calculations and nested sampling predict catalyst surface structures as functions of temperature and gas pressure."
+  summary: "Nested sampling predicts the phases of Lennard-Jones particles adsorbed on flat and stepped surfaces."
   url: "https://doi.org/10.1039/D4CP00050A"
   link_label: "Read paper"
 
