@@ -10,7 +10,7 @@ permalink: /gallery/
   {% for image in site.static_files %}
     {% if image.path contains 'assets/photos' %}
     {% assign photo_alt = site.data.photo_alts[image.path] | default: "Wexler Group photograph" %}
-    <img src="{{ image.path | relative_url }}" alt="{{ photo_alt | escape }}" />
+    <img src="{{ image.path | relative_url }}" alt="{{ photo_alt | escape }}" loading="lazy" decoding="async" />
     {% endif %}
   {% endfor %}
 </div>

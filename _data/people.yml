@@ -1,7 +1,7 @@
 principal_investigator:
   name: Robert B. Wexler
   role: Assistant Professor of Chemistry
-  image: /assets/images/rob-photo.png
+  image: /assets/images/rob-wexler.jpg
   image_alt: Robert B. Wexler
   background:
     - Postdoctoral Research Associate, Princeton University (2019–2022)
@@ -24,7 +24,7 @@ current_members:
 
   - name: Junchi Chen
     role: Graduate Student
-    image: /assets/images/junchi-photo.png
+    image: /assets/images/junchi-chen.jpg
     image_alt: Junchi Chen
     background:
       - M.E., Southern University of Science and Technology (2022)
@@ -61,7 +61,7 @@ current_members:
 
   - name: Sebastian Pujet
     role: Undergraduate Student
-    image: /assets/images/sebastian-photo.jpg
+    image: /assets/images/sebastian-pujet.jpg
     image_alt: Sebastian Pujet
     background:
       - Chemical Engineering & Computer Science
