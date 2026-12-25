@@ -42,7 +42,7 @@ teaching_page: true
 <div class="teaching-course-body">
   <div class="teaching-course-text">
     <p>CHEM 4020/5020 covers the properties and kinetic theory of gases, chemical thermodynamics, and statistical mechanics.</p>
-    <p class="teaching-semesters"><strong>Semesters:</strong> Spring 2023, Spring 2024, and Spring 2025</p>
+    <p class="teaching-semesters"><strong>Semesters:</strong> Spring 2023, Spring 2024, Spring 2025, and Spring 2026</p>
     <div class="teaching-links">
       <a href="https://wexlergroup.github.io/chem-4020-5020/" aria-label="CHEM 4020/5020 course website">Course Website</a>
       <a href="../assets/chem-402-5020/syllabus.pdf" aria-label="CHEM 4020/5020 syllabus PDF">Syllabus (PDF)</a>
