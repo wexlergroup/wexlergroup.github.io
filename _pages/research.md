@@ -13,7 +13,7 @@ research_page: true
 The Wexler Group develops computational materials chemistry methods for energy conversion and environmental
 applications. The projects described here concern catalyst surface reconstruction, solar thermochemical hydrogen
 production, and nanocrystal synthesis. Related work on CO<sub>2</sub> conversion, ferroelectric energy harvesting, and
-solar energy conversion is included on the [Papers](/papers/) page.
+solar energy conversion is listed under the PI's earlier research on the [Papers](/papers/) page.
 
 
 Across these projects, we use statistical thermodynamics, first-principles quantum-mechanical calculations, Monte Carlo
