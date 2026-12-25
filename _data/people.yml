@@ -13,6 +13,7 @@ principal_investigator:
 current_members:
   - name: Manish Kumar
     role: Postdoctoral Research Associate
+    research: "Models oxygen vacancies in metal oxides, including perovskites for [thermochemical hydrogen production](/research/#solar-thermochemical-hydrogen-production)."
     image: /assets/images/manish-photo-1.jpg
     image_alt: Manish Kumar
     background:
@@ -24,6 +25,7 @@ current_members:
 
   - name: Junchi Chen
     role: Graduate Student
+    research: "Predicts the equilibrium shapes of [manganese sulfide nanocrystals](/research/#nanocrystal-synthesis) from first-principles calculations."
     image: /assets/images/junchi-chen.jpg
     image_alt: Junchi Chen
     background:
@@ -34,6 +36,7 @@ current_members:
 
   - name: Bridget Ferris
     role: Graduate Student
+    research: "Develops and applies computational methods for modeling point defects in materials."
     image: /assets/images/bridget-ferris.jpg
     image_alt: Bridget Ferris
     background:
@@ -43,6 +46,7 @@ current_members:
 
   - name: Eyob Tewelde
     role: Graduate Student
+    research: "Simulates and designs [metal oxide perovskites](/research/#solar-thermochemical-hydrogen-production) for thermochemical water and carbon dioxide splitting. Primary developer of the group's [nested sampling](/research/#surface-phase-diagrams) methods and [FreeBird.jl](/software/#freebird) software."
     image: /assets/images/eyob-tewelde.jpg
     image_alt: Eyob Tewelde
     background:
@@ -52,6 +56,7 @@ current_members:
 
   - name: Anna Csiki-Fejer
     role: Graduate Student
+    research: "Simulates how small nucleolar RNAs fold and assemble with proteins, using molecular dynamics."
     image: /assets/images/anna-csiki-fejer.jpg
     image_alt: Anna Csiki-Fejer
     background:
@@ -61,6 +66,7 @@ current_members:
 
   - name: Sebastian Pujet
     role: Undergraduate Student
+    research: "Uses machine learning to predict oxygen-vacancy formation energies in metal oxides."
     image: /assets/images/sebastian-pujet.jpg
     image_alt: Sebastian Pujet
     background:

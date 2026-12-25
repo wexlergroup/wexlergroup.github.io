@@ -59,7 +59,7 @@ var store = [
     {%- assign role = person.role | default: person.former_role -%}
     {%- assign details = person.background | join: "; " -%}
     {%- if details == "" -%}{%- assign details = person.current_position -%}{%- endif -%}
-    {%- capture summary -%}{{ role }}{% if details %}; {{ details }}{% endif %}{%- endcapture -%}
+    {%- capture summary -%}{{ role }}{% if person.research %}. {{ person.research | markdownify | strip_html | normalize_whitespace }} {{ details }}{% elsif details %}; {{ details }}{% endif %}{%- endcapture -%}
   {
     "title": {{ person.name | jsonify }},
     "excerpt": {{ summary | jsonify }},
