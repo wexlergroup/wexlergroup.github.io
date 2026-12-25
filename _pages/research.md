@@ -151,8 +151,8 @@ operating conditions. The current research questions are:
     <figcaption>Manganese sulfide (MnS) made from two manganese halides. Halides and crystal structures are from
     <a href="https://doi.org/10.1039/D2NR05854E">Gendler et al., 2023</a>. Shapes are equilibrium predictions for a vacuum
     under sulfur-poor conditions, drawn from the surface energies in
-    <a href="https://doi.org/10.48550/arXiv.2603.05420">Chen et al., 2026</a>. Their relative size has no
-    meaning.</figcaption>
+    <a href="https://doi.org/10.48550/arXiv.2603.05420">Chen et al., 2026</a>. Their relative size has no meaning. In the
+    experiments, the wurtzite particles were bullet-shaped, and the rock salt particles were rounded.</figcaption>
   </figure>
   <div class="research-description" markdown="1">
 
