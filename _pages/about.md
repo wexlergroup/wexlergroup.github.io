@@ -86,9 +86,9 @@ is based in the Department of Chemistry at Washington University in St. Louis.
 ## Join the Group
 
 <div class="about-recruitment">
-  <p>The Wexler Group is recruiting Ph.D. students for all ongoing research projects. Prospective graduate students apply through the Washington University Department of Chemistry. WashU undergraduates and prospective postdoctoral researchers may inquire by email.</p>
+  <p>The Wexler Group is recruiting Ph.D. students for all ongoing research projects. WashU undergraduates and prospective postdoctoral researchers may inquire by email.</p>
   <div class="about-links">
-    <a href="https://chemistry.wustl.edu/graduate">Graduate Program</a>
+    <a href="/join/">How to Join</a>
     <a href="mailto:wexler@wustl.edu">Email Prof. Wexler</a>
   </div>
 </div>

@@ -3,10 +3,10 @@ layout: none
 ---
 {%- comment -%}
 Overrides the theme's search index, which covers only news posts.
-Adds every paper, software package, course, research topic, and group member, the About page, and
-the photo descriptions in the gallery. Page sections are found by their headings, so new entries on
-those pages are indexed automatically. The Related Work lists on the Research page are left out,
-because each of those papers has its own entry.
+Adds every paper, software package, course, research topic, and group member, the About and Join the
+Group pages, and the photo descriptions in the gallery. Page sections are found by their headings, so
+new entries on those pages are indexed automatically. The Related Work lists on the Research page are
+left out, because each of those papers has its own entry.
 {%- endcomment -%}
 
 var store = [
@@ -18,7 +18,7 @@ var store = [
   },
   {%- endfor -%}
 
-  {%- assign sources = "/about/ h2,/papers/ h3,/software/ h3,/teaching/ h2,/research/ h2" | split: "," -%}
+  {%- assign sources = "/about/ h2,/papers/ h3,/software/ h3,/teaching/ h2,/research/ h2,/join/ h2" | split: "," -%}
   {%- for source in sources -%}
     {%- assign source_parts = source | split: " " -%}
     {%- assign open_tag = source_parts[1] | prepend: "<" -%}
@@ -27,7 +27,7 @@ var store = [
     {%- assign sections = source_page.content | markdownify | split: open_tag -%}
     {%- assign intro = sections | first | split: "</h1>" | last | split: "<nav" | first | split: "<h2" | first -%}
     {%- assign intro = intro | prepend: " " | prepend: source_page.excerpt | strip_html | normalize_whitespace -%}
-    {%- if intro != "" %}
+    {%- if intro != "" and source_page.url != "/join/" %}
   {
     "title": {{ source_page.title | jsonify }},
     "excerpt": {{ intro | jsonify }},
@@ -39,11 +39,17 @@ var store = [
       {%- assign anchor = section_parts[0] | split: 'id="' | last | split: '"' | first -%}
       {%- comment -%} This About section holds only buttons to other pages. {%- endcomment -%}
       {%- if anchor == "explore-our-work" -%}{%- continue -%}{%- endif -%}
+      {%- assign section_url = source_parts[0] | append: "#" | append: anchor -%}
+      {%- comment -%}
+      This short About section repeats the introduction of the Join the Group page. Its entry opens that page,
+      and the introduction has no entry of its own, so that the results do not list the same text twice.
+      {%- endcomment -%}
+      {%- if section_url == "/about/#join-the-group" -%}{%- assign section_url = "/join/" -%}{%- endif -%}
       {%- assign text = section_parts[1] | split: '<div class="publication-links"' | first | split: '<h3 id="related-work' | first | split: "<h2" | first -%}
   {
     "title": {{ section_parts[0] | prepend: open_tag | strip_html | normalize_whitespace | jsonify }},
     "excerpt": {{ text | strip_html | normalize_whitespace | jsonify }},
-    "url": {{ source_parts[0] | append: "#" | append: anchor | relative_url | jsonify }}
+    "url": {{ section_url | relative_url | jsonify }}
   },
     {%- endfor -%}
   {%- endfor -%}

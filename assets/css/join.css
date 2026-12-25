@@ -1,0 +1,42 @@
+.join-page { max-width: 1120px; margin: 0 auto; color: #252728; line-height: 1.7; }
+.join-page a { color: #285b68; text-decoration: underline; text-underline-offset: 0.18em; }
+.join-page a:hover { color: #173f49; }
+.join-page a:focus-visible { outline: 3px solid #a51417; outline-offset: 4px; }
+.join-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 1rem 0 2rem;
+  padding: 0.75rem 0;
+  border-block: 1px solid #e0e4e5;
+}
+.join-nav a { display: inline-flex; align-items: center; min-height: 44px; }
+.join-page > h2 {
+  margin: 2.5rem 0 1.5rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 2px solid #a51417;
+  line-height: 1.4;
+  scroll-margin-top: 1rem;
+}
+.join-group { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 2rem; align-items: start; }
+.join-text > p:first-child { margin-top: 0; }
+.join-links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.join-page .join-links a, .join-page .join-email {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid #70848b;
+  border-radius: 0.2rem;
+  font-size: 0.85em;
+}
+.join-page .join-links a:hover { background: #f4f6f6; }
+.join-send { padding: 1.25rem 1.5rem 1.5rem; background: #f1f5f5; }
+.join-send .join-send-title { margin: 0 0 0.5rem; font-weight: 700; }
+.join-send ul { margin: 0 0 1.25rem; padding-left: 1.2rem; }
+.join-send li { margin-bottom: 0.35rem; font-size: 0.95em; }
+.join-page .join-email { border-color: #285b68; background: #285b68; color: #fff; text-decoration: none; }
+.join-page .join-email:hover { background: #173f49; color: #fff; }
+@media (max-width: 760px) {
+  .join-group { grid-template-columns: 1fr; gap: 1.5rem; }
+}
