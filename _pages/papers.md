@@ -281,6 +281,9 @@ Choudhary, K.; Wines, D.; Li, K.; Garrity, K. F.; Gupta, V.; Romero, A. H.; Krog
 ## PI's Postdoctoral Research
 {: #pi-postdoctoral-research}
 
+<details class="papers-earlier" markdown="1">
+<summary>11 papers, 2020–2023</summary>
+
 <article class="publication" markdown="1">
 
 ### Engineering Relaxor Behavior in (BaTiO<sub>3</sub>)<sub><i>n</i></sub>/(SrTiO<sub>3</sub>)<sub><i>n</i></sub> Superlattices.
@@ -481,8 +484,13 @@ Kim, Y.-H.; Kim, S.; Kakekhani, A.; Park, J.; Park, J.-H.; Lee, D.; Heo, S.; Xu,
 
 </article>
 
+</details>
+
 ## PI's Graduate Research
 {: #pi-graduate-research}
+
+<details class="papers-earlier" markdown="1">
+<summary>7 papers, 2016–2019</summary>
 
 <article class="publication" markdown="1">
 
@@ -611,8 +619,13 @@ Naylor, C. H.; Parkin, W. M.; Gao, Z.; Kang, H.; Noyan, M.; <a class="person-lin
 
 </article>
 
+</details>
+
 ## PI's Undergraduate Research
 {: #pi-undergraduate-research}
+
+<details class="papers-earlier" markdown="1">
+<summary>3 papers, 2014–2016</summary>
 
 <article class="publication" markdown="1">
 
@@ -667,5 +680,7 @@ Levine, F.; Kayea III, R. V.; <a class="person-link" href="{{ '/people/#robert-b
 </div>
 
 </article>
+
+</details>
 
 </div>

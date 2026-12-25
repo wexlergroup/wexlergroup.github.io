@@ -12,7 +12,8 @@
 }
 
 .papers-page a:hover { color: #173f49; }
-.papers-page a:focus-visible {
+.papers-page a:focus-visible,
+.papers-page summary:focus-visible {
   outline: 3px solid #a51417;
   outline-offset: 4px;
 }
@@ -34,6 +35,11 @@
   scroll-margin-top: 1rem;
 }
 .papers-section-note { margin: 0.75rem 0 0; color: #515b5e; }
+.papers-earlier { border-bottom: 1px solid #e0e4e5; }
+.papers-earlier summary { min-height: 44px; padding: 0.75rem 0.5rem; color: #285b68; font-weight: 700; cursor: pointer; }
+.papers-earlier summary:hover { background: #f4f6f6; color: #173f49; }
+.papers-earlier[open] summary { border-bottom: 1px solid #e0e4e5; }
+.papers-earlier .publication:last-child { border-bottom: 0; }
 .publication { padding: 1.5rem 0; border-bottom: 1px solid #e0e4e5; }
 .publication .publication-title {
   margin: 0 0 0.6rem;

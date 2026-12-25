@@ -32,6 +32,40 @@
     });
   });
 </script>
+{% if page.papers_page %}
+<script>
+  // The earlier papers are in folded sections. Open the section that a link leads to, by its heading or by a paper in it.
+  (function () {
+    function unfold(hash) {
+      var target = document.getElementById(hash.slice(1));
+      var section = target && (target.closest('.papers-earlier') || target.nextElementSibling);
+      if (!section || !section.matches('.papers-earlier') || section.open) return;
+      section.open = true;
+      return target;
+    }
+    // On a new page, the browser scrolls to the target by itself once the section is open.
+    unfold(location.hash);
+    window.addEventListener('hashchange', function () {
+      var target = unfold(location.hash);
+      if (target) target.scrollIntoView();
+    });
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('a[href*="#"]');
+      if (link && link.pathname === location.pathname) unfold(link.hash);
+    }, true);
+
+    // Print every paper, then fold the sections again.
+    var folded = [];
+    window.addEventListener('beforeprint', function () {
+      folded = Array.from(document.querySelectorAll('.papers-earlier:not([open])'));
+      folded.forEach(function (section) { section.open = true; });
+    });
+    window.addEventListener('afterprint', function () {
+      folded.forEach(function (section) { section.open = false; });
+    });
+  })();
+</script>
+{% endif %}
 <script>
   // A search result on the current page: close the search panel so that the page can scroll to it.
   document.addEventListener('click', function (event) {
