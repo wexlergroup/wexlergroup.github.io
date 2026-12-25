@@ -29,7 +29,10 @@ teaching_page: true
       <a href="../assets/comp-prob-solv/syllabus.pdf" aria-label="CHEM 4050/5050 syllabus PDF">Syllabus (PDF)</a>
     </div>
   </div>
-  <img class="teaching-image" src="../assets/comp-prob-solv/logo.png" alt="Computer in a chemistry laboratory surrounded by molecular models and glassware" loading="lazy">
+  <figure class="teaching-figure">
+    <img src="../assets/comp-prob-solv/adsorption-isotherms.svg" width="400" height="292" alt="Line plot of surface coverage against chemical potential at three temperatures. Coverage rises from zero to one, and the rise is steepest at the lowest temperature." loading="lazy">
+    <figcaption>Monte Carlo simulation of gas adsorption on a surface. At low temperature, attraction between neighboring particles makes the surface fill abruptly. Temperature and chemical potential are in units of the attraction energy.</figcaption>
+  </figure>
 </div>
 
 </section>
@@ -48,7 +51,10 @@ teaching_page: true
       <a href="../assets/chem-402-5020/syllabus.pdf" aria-label="CHEM 4020/5020 syllabus PDF">Syllabus (PDF)</a>
     </div>
   </div>
-  <img class="teaching-image" src="../assets/chem-402-5020/logo.png" alt="Blue cube with a snowflake and red cube with flames" loading="lazy">
+  <figure class="teaching-figure">
+    <img src="../assets/chem-402-5020/maxwell-boltzmann-speeds.svg" width="434" height="292" alt="Line plot of the speed distribution of nitrogen molecules at 100, 300, and 1000 kelvin. The distribution broadens and its peak moves to higher speed as temperature rises." loading="lazy">
+    <figcaption>Maxwell–Boltzmann speed distributions of nitrogen gas. As temperature rises, the most probable speed increases and the distribution broadens.</figcaption>
+  </figure>
 </div>
 
 </section>

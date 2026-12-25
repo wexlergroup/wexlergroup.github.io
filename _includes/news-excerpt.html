@@ -1,5 +1,5 @@
 {%- comment -%}Preserve the theme's short summaries while linking member names.{%- endcomment -%}
-{%- assign excerpt = include.excerpt | markdownify | strip_html | truncate: 160 | escape -%}
+{%- assign excerpt = include.excerpt | markdownify | strip_html | truncatewords: 35 | replace: ',...', '...' | escape -%}
 {%- assign members = site.data.people.current_members | concat: site.data.people.former_members -%}
 {%- for person in members -%}
   {%- assign anchor = person.name | slugify -%}
