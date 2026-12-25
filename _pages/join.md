@@ -55,7 +55,7 @@ first-principles calculations, Monte Carlo simulations, data science, and machin
   <div class="join-text">
     <p>Undergraduate researchers in the group have studied chemistry, chemical engineering, computer science, data science, mathematics, physics, economics, and anthropology. They work with Rob, graduate students, and postdoctoral researchers.</p>
     <p>Undergraduates have coauthored papers on <a href="https://doi.org/10.1021/acs.jctc.5c01348">simulation software for interfaces</a> and <a href="https://doi.org/10.1103/9y8g-pz34">machine learning for defects</a>, and a preprint on <a href="https://doi.org/10.48550/arXiv.2611.15297">oxygen vacancies in metal oxides</a>.</p>
-    <p>The Department of Chemistry offers research for credit. You need a faculty mentor's approval before you register.</p>
+    <p>Undergraduates work in the group for course credit or, in special cases, for pay. The Department of Chemistry offers research for credit, and you need a faculty mentor's approval before you register.</p>
     <div class="join-links">
       <a href="https://chemistry.washu.edu/undergraduate-research">Research for Credit</a>
       <a href="https://undergradresearch.washu.edu/getting-started">Getting Started in Research</a>
