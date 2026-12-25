@@ -36,7 +36,7 @@ current_members:
 
   - name: Bridget Ferris
     role: Graduate Student
-    research: "Develops and applies computational methods for modeling point defects and surface reactions."
+    research: "Develops and applies computational methods for modeling point defects in materials."
     image: /assets/images/bridget-ferris.jpg
     image_alt: Bridget Ferris
     background:
@@ -46,7 +46,7 @@ current_members:
 
   - name: Eyob Tewelde
     role: Graduate Student
-    research: "Simulates and designs metal oxide perovskites for thermochemical water and carbon dioxide splitting."
+    research: "Simulates and designs metal oxide perovskites for thermochemical water and carbon dioxide splitting. Primary developer of the group's nested sampling methods and FreeBird.jl software."
     image: /assets/images/eyob-tewelde.jpg
     image_alt: Eyob Tewelde
     background:
