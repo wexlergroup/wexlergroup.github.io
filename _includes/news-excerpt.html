@@ -1,5 +1,10 @@
 {%- comment -%}Preserve the theme's short summaries while linking member names.{%- endcomment -%}
-{%- assign excerpt = include.excerpt | markdownify | strip_html | truncate: 160 | escape -%}
+{%- assign excerpt = include.excerpt | markdownify | strip_html | strip -%}
+{%- assign word_count = excerpt | number_of_words -%}
+{%- if word_count > 35 -%}
+  {%- assign excerpt = excerpt | truncatewords: 35 | replace: ',...', '...' -%}
+{%- endif -%}
+{%- assign excerpt = excerpt | escape -%}
 {%- assign members = site.data.people.current_members | concat: site.data.people.former_members -%}
 {%- for person in members -%}
   {%- assign anchor = person.name | slugify -%}

@@ -1,7 +1,9 @@
 <script src="https://cdn.jsdelivr.net/npm/glider-js@1/glider.min.js"></script>
 <script>
   window.addEventListener('load', function(){
-    new Glider(document.querySelector('.glider'), {
+    var slider = document.querySelector('.glider');
+    if (!slider) return;
+    new Glider(slider, {
       slidesToShow: 3,          // show 3 images at once
       slidesToScroll: 1,
       dots: '.dots',
@@ -29,4 +31,19 @@
       ]
     });
   });
+</script>
+<script>
+  // A search result on the current page: close the search panel so that the page can scroll to it.
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest('#results a');
+    if (!link || !link.hash || link.pathname !== location.pathname) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+    if (!target) return;
+    event.preventDefault();
+    event.stopPropagation();
+    document.querySelector('.search__toggle').click();
+    history.pushState(null, '', link.hash);
+    target.scrollIntoView();
+  }, true);
 </script>

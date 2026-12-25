@@ -23,7 +23,9 @@
 .teaching-course-text { min-width: 0; }
 .teaching-course-text > p:first-child { margin-top: 0; }
 .teaching-course-text .teaching-semesters { font-size: 0.85em; color: #515b5e; }
-.teaching-course .teaching-image { display: block; width: 100%; height: auto; max-height: 340px; object-fit: contain; margin: 0; }
+.teaching-course .teaching-figure { display: block; margin: 0; }
+.teaching-course .teaching-figure img { display: block; width: 100%; height: auto; margin: 0; }
+.teaching-course .teaching-figure figcaption { margin: 0.75rem 0 0; color: #515b5e; font-family: inherit; font-size: 0.85em; line-height: 1.5; }
 .teaching-links { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .teaching-links a {
   display: inline-flex;
@@ -37,5 +39,5 @@
 .teaching-links a:hover { background: #f4f6f6; }
 @media (max-width: 760px) {
   .teaching-course-body { grid-template-columns: 1fr; gap: 1.5rem; }
-  .teaching-course .teaching-image { max-width: 440px; margin-inline: auto; }
+  .teaching-course .teaching-figure { max-width: 440px; margin-inline: auto; }
 }

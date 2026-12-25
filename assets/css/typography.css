@@ -1,13 +1,32 @@
-/* Site-wide alignment, including text inside theme and page-specific cards. */
+/* Site-wide type size and alignment. */
+
+/* The theme enlarges text to 20px and then 22px on wide screens, which pushes the last menu item out of view. */
+@media (min-width: 48em) {
+  html {
+    font-size: 18px;
+  }
+}
+
 .directory-page-title {
   margin: 0 0 0.5em;
   padding-top: 1rem;
   line-height: 1;
 }
 
-body,
-body * {
-  text-align: justify !important;
+/* News posts mark paragraphs with the theme's text-justify class. */
+.text-justify {
+  text-align: left !important;
+}
+
+/* News lists: a date above a readable summary. */
+.archive__item-date {
+  margin: 0 0 0.25em;
+  color: #596164;
+  font-size: 0.85em;
+}
+
+.archive__item-excerpt {
+  font-size: 0.9em;
 }
 
 /* Use the same treatment for every linked member name in news stories. */
