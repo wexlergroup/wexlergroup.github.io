@@ -10,9 +10,9 @@ join_page: true
 
 <h1 id="join" class="directory-page-title">Join the Group</h1>
 
-The Wexler Group is recruiting Ph.D. students for all ongoing research projects. WashU undergraduates and prospective
-postdoctoral researchers may inquire by email at [wexler@wustl.edu](mailto:wexler@wustl.edu).
-[Robert B. Wexler](/people/#robert-b-wexler) (Rob), Assistant Professor of Chemistry, leads the group.
+The Wexler Group is recruiting Ph.D. students for all ongoing research projects. WashU undergraduates may
+inquire by email at [wexler@wustl.edu](mailto:wexler@wustl.edu), as may postdoctoral researchers who have or plan to seek a
+fellowship. [Robert B. Wexler](/people/#robert-b-wexler) (Rob), Assistant Professor of Chemistry, leads the group.
 
 The projects concern [surface phase diagrams](/research/#surface-phase-diagrams),
 [solar thermochemical hydrogen production](/research/#solar-thermochemical-hydrogen-production), and
@@ -78,7 +78,8 @@ first-principles calculations, Monte Carlo simulations, data science, and machin
 
 <div class="join-group">
   <div class="join-text">
-    <p>Prospective postdoctoral researchers may inquire by email. Postdoctoral researchers in the group have written papers on <a href="https://doi.org/10.1039/D4CP00050A">surface phase diagrams</a>, the simulation package <a href="https://doi.org/10.1021/acs.jctc.5c01348">FreeBird.jl</a>, and <a href="https://doi.org/10.1039/D6TA06895B">oxygen vacancies in perovskites</a> for hydrogen production.</p>
+    <p>The group does not have a funded postdoctoral opening now. Researchers who have or plan to seek a fellowship may inquire by email.</p>
+    <p>Postdoctoral researchers in the group have written papers on <a href="https://doi.org/10.1039/D4CP00050A">surface phase diagrams</a>, the simulation package <a href="https://doi.org/10.1021/acs.jctc.5c01348">FreeBird.jl</a>, and <a href="https://doi.org/10.1039/D6TA06895B">oxygen vacancies in perovskites</a> for hydrogen production.</p>
     <div class="join-links">
       <a href="{{ '/papers/' | relative_url }}">Papers</a>
       <a href="{{ '/software/' | relative_url }}">Software</a>
