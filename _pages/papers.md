@@ -101,7 +101,8 @@ Witman, M. D.; <a class="person-link" href="{{ '/people/#sebastian-pujet' | rela
   <a href="../assets/papers/Kumar2026.pdf" aria-label="PDF: Local B-Site Chemistry Controls Oxygen-Vacancy Energetics in Ca–Ce–Ti–Mn Perovskites for Thermochemical Hydrogen Production.">PDF</a>
   <a href="https://doi.org/10.1039/D6TA06895B" aria-label="DOI: Local B-Site Chemistry Controls Oxygen-Vacancy Energetics in Ca–Ce–Ti–Mn Perovskites for Thermochemical Hydrogen Production.">DOI</a>
   <a href="https://github.com/wexlergroup/cctm-screening" aria-label="Code: Local B-Site Chemistry Controls Oxygen-Vacancy Energetics in Ca–Ce–Ti–Mn Perovskites for Thermochemical Hydrogen Production.">Code</a>
-  <a href="https://doi.org/10.17172/nomad.6d7e-hvb1" aria-label="Data: Local B-Site Chemistry Controls Oxygen-Vacancy Energetics in Ca–Ce–Ti–Mn Perovskites for Thermochemical Hydrogen Production.">Data</a>
+  <a href="https://doi.org/10.17172/nomad.6d7e-hvb1" aria-label="Data (NOMAD): Local B-Site Chemistry Controls Oxygen-Vacancy Energetics in Ca–Ce–Ti–Mn Perovskites for Thermochemical Hydrogen Production.">Data (NOMAD)</a>
+  <a href="https://doi.org/10.5281/zenodo.24388820" aria-label="Data (Zenodo): Local B-Site Chemistry Controls Oxygen-Vacancy Energetics in Ca–Ce–Ti–Mn Perovskites for Thermochemical Hydrogen Production.">Data (Zenodo)</a>
 </div>
 
 </article>

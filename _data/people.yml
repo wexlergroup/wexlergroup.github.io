@@ -68,16 +68,10 @@ current_members:
     email: p.sebastian@wustl.edu
     office: Jolley Hall 408
 
-  - name: Audrey Hooper
-    role: Undergraduate Student
-    image: /assets/images/audrey-headshot.jpg
-    image_alt: Audrey Hooper
-    background:
-      - Chemistry & Physics
-    email: a.v.hooper@wustl.edu
-    office: Jolley Hall 408
-
 former_members:
+  - name: Audrey Hooper
+    former_role: Undergraduate Researcher in Chemistry and Physics
+
   - name: Avital Isakov
     former_role: Undergraduate Researcher in Chemistry and Anthropology
     current_position: Graduate Student, Alexandrova Lab, UCLA
