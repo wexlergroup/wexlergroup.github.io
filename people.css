@@ -130,6 +130,7 @@
   overflow-wrap: anywhere;
 }
 
+.people-research p,
 .people-background p {
   margin: 0;
 }

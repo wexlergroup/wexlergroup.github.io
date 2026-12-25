@@ -13,7 +13,7 @@ principal_investigator:
 current_members:
   - name: Manish Kumar
     role: Postdoctoral Research Associate
-    research: "Models oxygen vacancies in metal oxides, including perovskites for thermochemical hydrogen production."
+    research: "Models oxygen vacancies in metal oxides, including perovskites for [thermochemical hydrogen production](/research/#solar-thermochemical-hydrogen-production)."
     image: /assets/images/manish-photo-1.jpg
     image_alt: Manish Kumar
     background:
@@ -25,7 +25,7 @@ current_members:
 
   - name: Junchi Chen
     role: Graduate Student
-    research: "Predicts the equilibrium shapes of manganese sulfide nanocrystals from first-principles calculations."
+    research: "Predicts the equilibrium shapes of [manganese sulfide nanocrystals](/research/#nanocrystal-synthesis) from first-principles calculations."
     image: /assets/images/junchi-chen.jpg
     image_alt: Junchi Chen
     background:
@@ -46,7 +46,7 @@ current_members:
 
   - name: Eyob Tewelde
     role: Graduate Student
-    research: "Simulates and designs metal oxide perovskites for thermochemical water and carbon dioxide splitting. Primary developer of the group's nested sampling methods and FreeBird.jl software."
+    research: "Simulates and designs [metal oxide perovskites](/research/#solar-thermochemical-hydrogen-production) for thermochemical water and carbon dioxide splitting. Primary developer of the group's [nested sampling](/research/#surface-phase-diagrams) methods and [FreeBird.jl](/software/#freebird) software."
     image: /assets/images/eyob-tewelde.jpg
     image_alt: Eyob Tewelde
     background:

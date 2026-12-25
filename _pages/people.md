@@ -61,7 +61,7 @@ layout: splash
           <p class="people-role">{{ person.role }}</p>
         </div>
         {% if person.research %}
-          <p class="people-research">{{ person.research }}</p>
+          <div class="people-research">{{ person.research | markdownify }}</div>
         {% endif %}
         <div class="people-background">
           {% for item in person.background %}
