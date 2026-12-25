@@ -1,13 +1,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glider-js@1/glider.min.css" />
 <link rel="icon" href="/assets/logo/logo-without-text.ico">
-{% if page.header.crop_group_photo %}
-<style>
-  .page__hero-image {
-    aspect-ratio: 2.4 / 1;
-    object-fit: cover;
-    object-position: center 15%;
-  }
-</style>
+{% if page.home_page %}
+<link rel="stylesheet" href="{{ "/assets/css/home.css" | relative_url }}">
 {% endif %}
 
 {% if page.about_page %}

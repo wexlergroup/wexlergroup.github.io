@@ -1,0 +1,24 @@
+# Papers shown on the home page and under "Selected Papers and Preprints" on the About page.
+# "status" is optional, for example "In press". "link_label" is "Read paper" or "Read preprint".
+
+- title: "Surface Phase Diagrams from Nested Sampling"
+  journal: "Phys. Chem. Chem. Phys."
+  year: 2024
+  summary: "First-principles calculations and nested sampling predict catalyst surface structures as functions of temperature and gas pressure."
+  url: "https://doi.org/10.1039/D4CP00050A"
+  link_label: "Read paper"
+
+- title: "Large-Scale Experimental Validation of Thermochemical Water-Splitting Oxides Discovered by Defect Graph Neural Networks"
+  journal: "Mater. Horiz."
+  year: 2026
+  summary: "Defect graph neural networks identified candidate thermochemical water-splitting oxides for experimental validation."
+  url: "https://doi.org/10.1039/D5MH01566A"
+  link_label: "Read paper"
+
+- title: "Equilibrium Thermochemistry and Crystallographic Morphology of Manganese Sulfide Nanocrystals"
+  journal: "npj Comput. Mater."
+  year: 2026
+  status: "In press"
+  summary: "Equilibrium thermochemistry predicts the crystal phase and morphology of manganese sulfide nanocrystals."
+  url: "https://doi.org/10.48550/arXiv.2603.05420"
+  link_label: "Read preprint"

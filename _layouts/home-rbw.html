@@ -1,22 +1,85 @@
 ---
-layout: archive-rbw
+layout: default
 ---
 
-{{ content }}
-
-<h3 class="archive__subtitle">Recent News</h3>
-
-{% if paginator %}
-  {% assign posts = paginator.posts %}
-{% else %}
-  {% assign posts = site.posts %}
-{% endif %}
-
-{% assign entries_layout = page.entries_layout | default: 'list' %}
-<div class="entries-{{ entries_layout }}">
-  {% for post in posts %}
-    {% include archive-single.html type=entries_layout %}
+{% comment %}
+The home page text is in the front matter of index.html, and the papers are in _data/selected_papers.yml.
+{% endcomment %}
+{% if paginator.page > 1 %}
+<div id="main" role="main">
+  <h1 id="page-title" class="directory-page-title">News, Page {{ paginator.page }}</h1>
+  <p><a href="{{ '/posts/' | relative_url }}">All news</a></p>
+  {% for post in paginator.posts %}
+    {% include archive-single.html %}
   {% endfor %}
+  {% include paginator.html %}
 </div>
+{% else %}
+<div id="main" class="home" role="main">
+  <div class="home-inner home-intro">
+    <div class="home-intro-text">
+      <h1>{{ page.intro.heading }}</h1>
+      <p>{{ page.intro.text }}</p>
+      <div class="home-actions">
+        <a class="home-button home-button-primary" href="{{ '/research/' | relative_url }}">Our Research</a>
+        <a class="home-button" href="{{ '/about/#join-the-group' | relative_url }}">Join the Group</a>
+      </div>
+    </div>
+    <img src="{{ page.intro.image_path | relative_url }}" alt="{{ page.intro.alt | escape }}" width="1400" height="1069">
+  </div>
 
-{% include paginator.html %}
+  <section class="home-section" aria-labelledby="home-research">
+    <div class="home-inner">
+      <h2 id="home-research">Research</h2>
+      <div class="home-research">
+        {% for area in page.research_areas %}
+        <a class="home-area" href="{{ area.url | relative_url }}">
+          <span class="home-area-figure"><img src="{{ area.image_path | relative_url }}" alt="{{ area.alt | escape }}" loading="lazy"></span>
+          <h3>{{ area.title }}</h3>
+          <p>{{ area.question }}</p>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <div class="home-section">
+    <div class="home-inner home-columns">
+      <section aria-labelledby="home-news">
+        <h2 id="home-news">News</h2>
+        <ul class="home-list home-news">
+          {% for post in site.posts limit: page.news_count %}
+          <li>
+            <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+            <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+        <a class="home-more" href="{{ '/posts/' | relative_url }}">All news</a>
+      </section>
+      <section aria-labelledby="home-papers">
+        <h2 id="home-papers">Selected Papers</h2>
+        <ul class="home-list">
+          {% for paper in site.data.selected_papers %}
+          <li>
+            <a href="{{ paper.url }}">{{ paper.title }}</a>
+            <span class="home-meta"><em>{{ paper.journal }}</em> {{ paper.year }}{% if paper.status %}, {{ paper.status | downcase }}{% endif %}</span>
+          </li>
+          {% endfor %}
+        </ul>
+        <a class="home-more" href="{{ '/papers/' | relative_url }}">All papers</a>
+      </section>
+    </div>
+  </div>
+
+  <section class="home-join" aria-labelledby="home-join">
+    <div class="home-inner">
+      <div>
+        <h2 id="home-join">Join the Group</h2>
+        <p>{{ page.join_text }}</p>
+      </div>
+      <a class="home-button home-button-primary" href="{{ '/about/#join-the-group' | relative_url }}">How to Join</a>
+    </div>
+  </section>
+</div>
+{% endif %}
