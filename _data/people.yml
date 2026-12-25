@@ -56,6 +56,7 @@ current_members:
 
   - name: Anna Csiki-Fejer
     role: Graduate Student
+    research: "Simulates how small nucleolar RNAs fold and assemble with proteins, using molecular dynamics."
     image: /assets/images/anna-csiki-fejer.jpg
     image_alt: Anna Csiki-Fejer
     background:
