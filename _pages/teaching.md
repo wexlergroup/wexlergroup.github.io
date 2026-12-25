@@ -31,7 +31,7 @@ teaching_page: true
   </div>
   <figure class="teaching-figure">
     <img src="../assets/comp-prob-solv/adsorption-isotherms.svg" width="400" height="292" alt="Line plot of surface coverage against chemical potential at three temperatures. Coverage rises from zero to one, and the rise is steepest at the lowest temperature." loading="lazy">
-    <figcaption>Monte Carlo simulation of gas adsorption on a surface. At low temperature, attraction between neighboring particles makes the surface fill abruptly. Temperature and chemical potential are in units of the attraction energy.</figcaption>
+    <figcaption>Monte Carlo simulation of gas adsorption on a surface. At low temperature, attraction between neighboring particles makes the surface fill abruptly. Chemical potential is in units of the attraction energy, and temperature is in units of that energy divided by the Boltzmann constant.</figcaption>
   </figure>
 </div>
 

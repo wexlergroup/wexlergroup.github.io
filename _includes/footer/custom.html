@@ -30,3 +30,18 @@
     });
   });
 </script>
+<script>
+  // A search result on the current page: close the search panel so that the page can scroll to it.
+  document.addEventListener('click', function (event) {
+    var link = event.target.closest('#results a');
+    if (!link || !link.hash || link.pathname !== location.pathname) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    var target = document.getElementById(decodeURIComponent(link.hash.slice(1)));
+    if (!target) return;
+    event.preventDefault();
+    event.stopPropagation();
+    document.querySelector('.search__toggle').click();
+    history.pushState(null, '', link.hash);
+    target.scrollIntoView();
+  }, true);
+</script>

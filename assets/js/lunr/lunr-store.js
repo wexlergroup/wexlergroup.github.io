@@ -37,9 +37,13 @@ var store = [
 
   {%- assign members = site.data.people.current_members | concat: site.data.people.former_members | unshift: site.data.people.principal_investigator -%}
   {%- for person in members -%}
+    {%- assign role = person.role | default: person.former_role -%}
+    {%- assign details = person.background | join: "; " -%}
+    {%- if details == "" -%}{%- assign details = person.current_position -%}{%- endif -%}
+    {%- capture summary -%}{{ role }}{% if details %}; {{ details }}{% endif %}{%- endcapture -%}
   {
     "title": {{ person.name | jsonify }},
-    "excerpt": {{ person.background | join: "; " | prepend: "; " | prepend: person.role | default: "" | jsonify }},
+    "excerpt": {{ summary | jsonify }},
     "url": {{ person.name | slugify | prepend: "/people/#" | relative_url | jsonify }}
   },
   {%- endfor -%}
@@ -51,3 +55,12 @@ var store = [
     "url": {{ "/about/" | relative_url | jsonify }}
   }
 ]
+
+// The theme splits text only at spaces and hyphens. This extra field, which is searched but not shown,
+// also separates words joined by dashes, slashes, and other punctuation, and drops accents.
+store.forEach(function (entry) {
+  entry.tags = (entry.title + " " + entry.excerpt)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[\u2013\u2014\/().,;:\u201c\u201d]/g, " ");
+});
