@@ -73,7 +73,7 @@ is based in the Department of Chemistry at Washington University in St. Louis.
   </div>
   <div class="about-publication">
     <h3>Equilibrium Thermochemistry and Crystallographic Morphology of Manganese Sulfide Nanocrystals</h3>
-    <p class="card-meta"><em>arXiv</em> · 2026 · Preprint</p>
+    <p class="card-meta"><em>npj Comput. Mater.</em> · 2026 · In press</p>
     <p>Equilibrium thermochemistry predicts the crystal phase and morphology of manganese sulfide nanocrystals.</p>
     <div class="about-links">
       <a href="https://doi.org/10.48550/arXiv.2603.05420" aria-label="Read preprint: Equilibrium Thermochemistry and Crystallographic Morphology of Manganese Sulfide Nanocrystals">Read preprint</a>
