@@ -36,7 +36,17 @@ operating conditions. The current research questions are:
 ## Surface Phase Diagrams
 
 <div class="research-topic">
-  <figure class="research-figure"><img src="/assets/images/catalyst-surfaces.png" alt="Surface phase diagram with ordered, disordered, and gas-phase adsorbates" loading="lazy"></figure>
+  <p class="research-lead"><strong>What structure does a catalyst surface take at its working temperature?</strong>
+  Our first test of nested sampling used a rigid, flat model surface, not a real catalyst. As the gas particles cool, they
+  condense into a disordered layer and then order at a lower temperature. Above about 80% coverage, they go straight from
+  gas to the ordered layer.</p>
+  <figure class="research-figure">
+    <img src="/assets/images/catalyst-surfaces.png" alt="Phase diagram of particles on a flat model surface, coverage against temperature, with ordered, disordered, and gas regions" width="1800" height="1000" loading="lazy">
+    <figcaption>Phases of particles on a flat Lennard-Jones (111) surface. Points are transition temperatures from nested
+    sampling, shown without error bars; lines are guides for the eye. Coverage counts all the free particles, including
+    those in the gas, and ε is the strength of the attraction between two particles. Redrawn from
+    <a href="https://doi.org/10.1039/D4CP00050A">Yang et al., 2024</a>.</figcaption>
+  </figure>
   <div class="research-description">
     <p>Catalyst activity and selectivity depend on surface structure and composition under reaction conditions.
     Temperature, pressure, and chemical environment can drive surface reconstruction and degradation, while
@@ -70,7 +80,18 @@ operating conditions. The current research questions are:
 ## Solar Thermochemical Hydrogen Production
 
 <div class="research-topic">
-  <figure class="research-figure"><img src="/assets/images/hydrogen-production.png" alt="Solar thermochemical hydrogen-production cycle and perovskite redox process" loading="lazy"></figure>
+  <p class="research-lead"><strong>What controls how easily a perovskite gives up oxygen?</strong>
+  In our <a href="https://doi.org/10.1039/D6TA06895B">calculations on Ca–Ce–Ti–Mn perovskites</a>, the main factor is
+  whether the two metal atoms bonded to the oxygen are titanium or manganese. Changing both from titanium to manganese
+  lowers the energy needed to remove the oxygen by 1.0 to 1.5 eV on average, depending on how much cerium is nearby. If
+  that energy is too low, steam cannot easily put the oxygen back.</p>
+  <figure class="research-figure">
+    <img src="/assets/images/hydrogen-production.png" alt="Two-step cycle: solar heat at 1350 °C removes oxygen from a perovskite, and steam at 850 °C restores it and releases hydrogen" width="1800" height="1000" loading="lazy">
+    <figcaption>The cycle for Ca<sub>2/3</sub>Ce<sub>1/3</sub>Ti<sub>1/3</sub>Mn<sub>2/3</sub>O<sub>3</sub>, not to scale.
+    In our calculations, oxygen is easiest to remove between two manganese atoms. Temperatures are from laser-heated
+    laboratory tests in <a href="https://doi.org/10.1039/D3EE00234A">Wexler et al., 2023</a>, and
+    <a href="https://doi.org/10.1039/D6TA06895B">Kumar et al., 2026</a>.</figcaption>
+  </figure>
   <div class="research-description">
     <p>Two-step solar thermochemical hydrogen production cycles use redox-active metal oxides to split water.
     Concentrated solar heat removes oxygen from the oxide at high temperature and low oxygen partial pressure.
@@ -121,7 +142,18 @@ operating conditions. The current research questions are:
 ## Nanocrystal Synthesis
 
 <div class="research-topic">
-  <figure class="research-figure"><img src="/assets/images/nanocrystals.png" alt="Halide-dependent synthesis pathways to wurtzite and rock-salt manganese sulfide nanocrystals" loading="lazy"></figure>
+  <p class="research-lead"><strong>Can the precursor set the crystal structure of a nanocrystal?</strong>
+  In experiments by our collaborators, changing only the manganese halide from chloride to bromide changed the manganese
+  sulfide product from wurtzite to rock salt. In our calculations for a vacuum, without halides or ligands, the equilibrium
+  shape is a rod for wurtzite manganese sulfide and a cube for rock salt manganese sulfide.</p>
+  <figure class="research-figure">
+    <img src="/assets/images/nanocrystals.png" alt="In one synthesis, manganese chloride gave wurtzite manganese sulfide, predicted to form rods, and manganese bromide gave rock salt manganese sulfide, predicted to form cubes" width="1800" height="1000" loading="lazy">
+    <figcaption>Manganese sulfide (MnS) made from two manganese halides. Halides and crystal structures are from
+    <a href="https://doi.org/10.1039/D2NR05854E">Gendler et al., 2023</a>. Shapes are equilibrium predictions for a vacuum
+    under sulfur-poor conditions, drawn from the surface energies in
+    <a href="https://doi.org/10.48550/arXiv.2603.05420">Chen et al., 2026</a>. Their relative size has no
+    meaning.</figcaption>
+  </figure>
   <div class="research-description" markdown="1">
 
 We combine experimental and computational methods to determine how halides affect the crystal structure and phase of

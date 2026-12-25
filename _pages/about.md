@@ -10,21 +10,21 @@ header:
   overlay_filter: "rgba(35, 22, 24, 0.72)"
 feature_row:
   - image_path: /assets/images/catalyst-surfaces.png
-    alt: "Surface phase diagram with ordered, disordered, and gas-phase adsorbates"
+    alt: "Phase diagram of particles on a flat model surface, coverage against temperature, with ordered, disordered, and gas regions"
     title: "Surface Phase Diagrams"
     excerpt: "First-principles calculations and nested sampling predict catalyst surface structures as functions of temperature and pressure."
     url: "/research/#surface-phase-diagrams"
     btn_label: "Explore Surface Research"
     btn_class: "btn--primary"
   - image_path: /assets/images/hydrogen-production.png
-    alt: "Solar thermochemical hydrogen-production cycle for a redox-active perovskite"
+    alt: "Two-step cycle: solar heat at 1350 °C removes oxygen from a perovskite, and steam at 850 °C restores it and releases hydrogen"
     title: "Solar Hydrogen Production"
     excerpt: "We design redox-active perovskites for solar thermochemical water splitting."
     url: "/research/#solar-thermochemical-hydrogen-production"
     btn_label: "Explore Hydrogen Research"
     btn_class: "btn--primary"
   - image_path: /assets/images/nanocrystals.png
-    alt: "Halide-dependent synthesis pathways to wurtzite and rock-salt manganese sulfide nanocrystals"
+    alt: "In one synthesis, manganese chloride gave wurtzite manganese sulfide, predicted to form rods, and manganese bromide gave rock salt manganese sulfide, predicted to form cubes"
     title: "Nanocrystal Synthesis"
     excerpt: "We study how precursors affect the crystal structure and phase of chalcogenide nanocrystals during synthesis."
     url: "/research/#nanocrystal-synthesis"
